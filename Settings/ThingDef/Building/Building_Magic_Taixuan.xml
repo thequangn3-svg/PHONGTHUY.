@@ -1,0 +1,72 @@
+<ThingDefs><List>
+
+<!--写给研究此MOD的小伙伴，这里其实是讨巧了，只是把所在格设置成了灵脉，没有任何技术含量，全图灵气总量和灵气浓度的算法其实并没有搞清楚。-->
+<!--初始自用 发布记得删除-->
+	<ThingDef Type="Building" Name="Building_MagicCushionTaixuan" Parent="FurnitureBase">
+		<ThingName>Pháp Toạ Thái Huyền</ThingName>	
+		<Desc>**Pháp tọa tu luyện bí chế của Thái Huyền Môn, giá thành cao. Bên trong khắc trận tụ linh ngũ hành, có thể phát tán lượng lớn linh khí ra xung quanh( chỉ cần xài cái này là đủ).**
+</Desc>
+		<Tags>
+			<Tag Name="Sitable" Level="1"/>
+			<Tag Name="Practice" Level="15"/>
+		</Tags>
+			<Frags>			
+				<li Frag="SeeTrain" />
+			</Frags>	
+		<TexScale>0.9</TexScale>
+		<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<BlockLight>0</BlockLight>	
+		<Collider>
+			<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+			<Data>
+			[6],
+			</Data>
+			<WorkOffset>
+				<li Index="0"  X="0" Y="0" Ang="181"/>
+			</WorkOffset>
+		</Collider>
+
+		<!--初始自用 发布记得删除-->
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BePackage>1</BePackage>
+			<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+			
+			<PracticeEffectiveness>1</PracticeEffectiveness>
+			<BeMade>
+				<WorkToMake>5</WorkToMake>	<!--难度系数-->
+				<Quality>0</Quality>		<!--质量-->
+				<StuffCategories>
+					<Stuff name = "MetalBlock"/>
+					<Stuff name = "WoodBlock"/>
+					<Stuff name = "RockBlock"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount>
+				<CostItems>
+				</CostItems>
+			</BeMade>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>3.55</y>
+				<z>1</z>
+			</SnowRenderData>
+		</Building>
+		<Ling>
+			<LingSource>8000</LingSource>
+			<AddionLing>1200</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+	</ThingDef>	
+	
+	
+	
+</List></ThingDefs>

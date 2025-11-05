@@ -1,0 +1,869 @@
+<ThingDefs><List>
+
+<!--写给研究此MOD的小伙伴，这里其实是讨巧了，只是把所在格设置成了灵脉，没有任何技术含量，全图灵气总量和灵气浓度的算法其实并没有搞清楚。-->
+<!--初始自用 发布记得删除-->
+
+	<!--一开局灵木料版-->
+	<ThingDef Type="Building" Name="Building_Taixuanlingmuliao" Parent="FurnitureBase">
+	<ThingName>Pháp Toạ Thái Huyền Mộc</ThingName>	
+	<Desc>。Pháp tọa Thái Huyền gỗ linh liệu – pháp tọa tu luyện chuyên dụng do Thái Huyền Môn bí chế, thích hợp sử dụng lúc khởi đầu. VH bởi Việt Bùi
+</Desc> <!--，灵气浓度1500，聚灵30-->
+	<Tags>
+
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>1500</LingSource>
+		<AddionLing>30</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+		<!--二开局灵木版-->
+<ThingDef Type="Building" Name="Building_Taixuanlingmu" Parent="FurnitureBase">
+	<ThingName>Pháp toạ Thái Huyền Gỗ Linh</ThingName>	
+	<Desc>Pháp tọa Thái Huyền gỗ linh – pháp tọa tu luyện chuyên dụng do Thái Huyền Môn bí chế, thích hợp sử dụng lúc khởi đầu. VH bởi Việt Bùi
+。</Desc> <!--灵气浓度2500，聚灵30，-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>300</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	<!--三早期玉髓版-->
+<ThingDef Type="Building" Name="Building_Taixuanyusui" Parent="FurnitureBase">
+	<ThingName>玉髓太玄法座</ThingName>	
+	<Desc>玉髓太玄门秘制修炼专用法座，适合早期使用。</Desc> <!--灵气浓度2500，聚灵30，-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>20</CostStuffCount>
+			<CostItems>
+				<Item name = "Item_JadeEssence" count = "20"/> <!--玉髓-->
+				<Item name = "Item_LingWood" count = "16"/> <!--灵木-->
+				<Item name = "Item_RoughWoodBlock" count = "120"/> <!--木料-->
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>2500</LingSource>
+		<AddionLing>30</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+					<!--四星髓版-->
+<ThingDef Type="Building" Name="Building_Taixuanxingsui" Parent="FurnitureBase">
+	<ThingName>星髓太玄法座</ThingName>	
+	<Desc>星髓太玄门秘制修炼专用法座。</Desc> <!--，灵气浓度3000，聚灵90-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>20</CostStuffCount>
+			<CostItems>
+				<Item name = "Item_StarEssence" count = "20"/> <!--星髓-->
+				<Item name = "Item_LingWood" count = "16"/> <!--灵木-->
+				<Item name = "Item_LingStone" count = "145"/> <!--灵石-->
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>3000</LingSource>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+					<!--五星髓碇版-->
+<ThingDef Type="Building" Name="Building_Taixuanxingsuiding" Parent="FurnitureBase">
+	<ThingName>星髓碇太玄法座</ThingName>	
+	<Desc>星髓碇太玄门秘制修炼专用法座。</Desc>  <!--，灵气浓度2800，聚灵60-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>20</CostStuffCount>
+			<CostItems>
+				<Item name = "Item_StarEssenceBlock" count = "20"/> <!--星髓碇-->
+				<Item name = "Item_LingWood" count = "16"/> <!--灵木-->
+				<Item name = "Item_LingStone" count = "145"/> <!--灵石-->
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>2800</LingSource>
+		<AddionLing>60</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+	
+	
+					<!--六天龙砂版-->
+<ThingDef Type="Building" Name="Building_TaixuanDragonShit" Parent="FurnitureBase">
+	<ThingName>Pháp toạ Thái Huyền Thiên Long Sa</ThingName>	
+	<Desc>Pháp tọa Thái Huyền Thiên Long Sa – pháp tọa tu luyện chuyên dụng do Thái Huyền Môn bí chế.
+。</Desc> <!--，灵气浓度5000，聚灵90-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+						<!--七朱果版-->
+<ThingDef Type="Building" Name="Building_Taixuanzhuguo" Parent="FurnitureBase">
+	<ThingName>Pháp toạ Thái Huyền Chu Quả</ThingName>	
+	<Desc>Pháp tọa Thái Huyền Chu Quả – pháp tọa tu luyện chuyên dụng do Thái Huyền Môn bí chế.
+。</Desc> <!--，灵气浓度5000，聚灵300-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>300</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+	<!--八 木枯藤版-->
+	<ThingDef Type="Building" Name="Building_TaixuanMuEssence" Parent="FurnitureBase">
+		<ThingName>Pháp tọa Thái Huyền Mộc Khô Đằng
+</ThingName>	
+		<Desc>Pháp tọa Thái Huyền Mộc Khô Đằng – pháp tọa tu luyện chuyên dụng do Thái Huyền Môn bí chế.
+。</Desc> <!--，灵气浓度5000，聚灵300-->
+		<Tags>
+			<Tag Name="Sitable" Level="1"/>
+			<Tag Name="Practice" Level="15"/>
+		</Tags>
+			<Frags>			
+				<li Frag="SeeTrain" />
+			</Frags>	
+		<TexScale>0.9</TexScale>
+		<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<BlockLight>0</BlockLight>	
+		<Collider>
+			<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+			<Data>
+			[6],
+			</Data>
+			<WorkOffset>
+				<li Index="0"  X="0" Y="0" Ang="181"/>
+			</WorkOffset>
+		</Collider>
+		
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BePackage>1</BePackage>
+			<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+			
+			<PracticeEffectiveness>1</PracticeEffectiveness>
+			<BeMade>
+				<WorkToMake>5</WorkToMake>
+				<Quality>0</Quality>
+				<StuffCategories>
+					<Stuff name = "MetalBlock"/>
+					<Stuff name = "WoodBlock"/>
+					<Stuff name = "RockBlock"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount>
+				<CostItems>
+				</CostItems>
+			</BeMade>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>3.55</y>
+				<z>1</z>
+			</SnowRenderData>
+		</Building>
+		<Ling>
+			<LingSource>5000</LingSource>
+			<AddionLing>300</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+	</ThingDef>	
+	
+								<!--九 五色金莲-->
+<ThingDef Type="Building" Name="Building_TaixuanShuiEssence" Parent="FurnitureBase">
+	<ThingName>Pháp tọa Thái Huyền Ngũ Sắc Kim Liên
+</ThingName>	
+	<Desc>Pháp tọa Thái Huyền Ngũ Sắc Kim Liên – pháp tọa tu luyện chuyên dụng, bí chế bởi môn phái Thái Huyền.
+。</Desc> <!--，灵气浓度5000，聚灵300-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>300</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+									<!--十 琅琊果-->
+<ThingDef Type="Building" Name="Building_TaixuanJinEssence" Parent="FurnitureBase">
+	<ThingName>Pháp tọa Thái Huyền Lang Nha Quả
+</ThingName>	
+	<Desc>Pháp tọa Thái Huyền Lang Nha Quả – pháp tọa tu luyện chuyên dụng, bí chế bởi môn phái Thái Huyền.
+</Desc> <!--，灵气浓度5000，聚灵300-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>300</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+										<!--十一 赭黄精-->
+<ThingDef Type="Building" Name="Building_TaixuanTuEssence" Parent="FurnitureBase">
+	<ThingName>Pháp Toạ Thái Huyền Chữ Hoàng Tinh</ThingName>	
+	<Desc>Pháp tọa Thái Huyền Chử Hoàng Tinh – pháp tọa tu luyện chuyên dụng, bí chế bởi môn phái Thái Huyền.</Desc> <!--，灵气浓度5000，聚灵300-->
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+		<Frags>			
+			<li Frag="SeeTrain" />
+		</Frags>	
+	<TexScale>0.9</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+		
+		<PracticeEffectiveness>1</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>5</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+			</CostItems>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.4</x>
+			<y>3.55</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<LingSource>5000</LingSource>
+		<AddionLing>300</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+											<!--十二 九转金丹-->
+	<ThingDef Type="Building" Name="Building_TaixuanHundredRefine" Parent="FurnitureBase">
+		<ThingName>Pháp toạ Thái Huyền Kim Đan</ThingName>	
+		<Desc>Pháp tọa Thái Huyền Kim Đan – Pháp tọa tu luyện chuyên dụng do Thái Huyền Môn chế tạo bí truyền.</Desc> <!--，灵气浓度5500，聚灵350-->
+		<Tags>
+			<Tag Name="Sitable" Level="1"/>
+			<Tag Name="Practice" Level="15"/>
+		</Tags>
+			<Frags>			
+				<li Frag="SeeTrain" />
+			</Frags>	
+		<TexScale>0.9</TexScale>
+		<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<BlockLight>0</BlockLight>	
+		<Collider>
+			<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+			<Data>
+			[6],
+			</Data>
+			<WorkOffset>
+				<li Index="0"  X="0" Y="0" Ang="181"/>
+			</WorkOffset>
+		</Collider>
+	
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BePackage>1</BePackage>
+			<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+			
+			<PracticeEffectiveness>1</PracticeEffectiveness>
+			<BeMade>
+				<WorkToMake>5</WorkToMake>
+				<Quality>0</Quality>
+				<StuffCategories>
+					<Stuff name = "MetalBlock"/>
+					<Stuff name = "WoodBlock"/>
+					<Stuff name = "RockBlock"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount>
+				<CostItems>
+				</CostItems>
+			</BeMade>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>3.55</y>
+				<z>1</z>
+			</SnowRenderData>
+		</Building>
+		<Ling>
+			<LingSource>5500</LingSource>
+			<AddionLing>350</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+	</ThingDef>	
+	
+												<!--十三 测试-->
+	<ThingDef Type="Building" Name="Building_TaixuanTest01" Parent="FurnitureBase">
+		<ThingName>Pháp Toạ Thử Nghiệm</ThingName>	
+		<Desc>Thử nghiệm, thông số cực cao. Việt hoá bởi Việt Bùi</Desc> <!--，灵气浓度5500，聚灵350-->
+		<Tags>
+			<Tag Name="Sitable" Level="1"/>
+			<Tag Name="Practice" Level="15"/>
+		</Tags>
+			<Frags>			
+				<li Frag="SeeTrain" />
+			</Frags>	
+		<TexScale>0.9</TexScale>
+		<TexPath>res/Sprs/buildingnew/building_fazuo01</TexPath>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<BlockLight>0</BlockLight>	
+		<Collider>
+			<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+			<Data>
+			[6],
+			</Data>
+			<WorkOffset>
+				<li Index="0"  X="0" Y="0" Ang="181"/>
+			</WorkOffset>
+		</Collider>
+	
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BePackage>1</BePackage>
+			<WorkTexPath>res/Sprs/buildingnew/building_fazuo01</WorkTexPath>
+			
+			<PracticeEffectiveness>1</PracticeEffectiveness>
+			<BeMade>
+				<WorkToMake>5</WorkToMake>
+				<Quality>0</Quality>
+				<StuffCategories>
+					<Stuff name = "MetalBlock"/>
+					<Stuff name = "WoodBlock"/>
+					<Stuff name = "RockBlock"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount>
+				<CostItems>
+				</CostItems>
+			</BeMade>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>3.55</y>
+				<z>1</z>
+			</SnowRenderData>
+		</Building>
+		<Ling>
+			<LingSource>16000</LingSource>
+			<AddionLing>3300</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+	</ThingDef>	
+	
+	</List></ThingDefs>
